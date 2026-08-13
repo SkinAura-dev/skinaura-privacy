@@ -186,7 +186,7 @@
 
       <p><strong>g) Limited product analytics</strong></p>
       <p>
-        When production analytics is enabled, SkinAura may process a limited set of product-usage events to understand whether core app
+        When production analytics is enabled, SkinAura uses PostHog to process a limited set of product-usage events to understand whether core app
         flows are working and to diagnose reliability problems. These events may use an installation identifier and a session identifier.
         SkinAura's current measurement design does not link those analytics identifiers to your SkinAura account and does not send
         advertising IDs, precise location, product names, ingredient lists, protection concerns, or free-form user content as analytics
@@ -230,7 +230,7 @@
         <li>Supabase or related backend services for app functionality</li>
         <li>Open Beauty Facts or Open Food Facts for barcode/product lookup</li>
         <li>Open-Meteo for UV, weather, and environmental information</li>
-        <li>An analytics service provider for limited product-usage events, if production analytics is enabled</li>
+        <li>PostHog for limited product-usage events, if production analytics is enabled</li>
       </ul>
       <p>
         When you scan a barcode, the barcode string may be sent to product lookup services to identify the product.
